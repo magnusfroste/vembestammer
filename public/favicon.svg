@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Vem bestämmer?">
+  <rect width="512" height="512" rx="112" fill="#2A7B8C"/>
+  <path d="M256 96 L432 196 L80 196 Z" fill="#FFFDF7"/>
+  <rect x="80" y="196" width="352" height="30" rx="8" fill="#FFFDF7"/>
+  <rect x="108" y="248" width="56" height="132" rx="10" fill="#FFFDF7"/>
+  <rect x="228" y="248" width="56" height="132" rx="10" fill="#FFFDF7"/>
+  <rect x="348" y="248" width="56" height="132" rx="10" fill="#FFFDF7"/>
+  <rect x="80" y="402" width="352" height="34" rx="10" fill="#FFFDF7"/>
+  <circle cx="256" cy="152" r="20" fill="#F2B441"/>
+</svg>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Vem bestämmer? – kommun, riksdag, regering och EU</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Vem bestämmer? i samhällskunskap åk 7–9: en fråga och tre eller fyra kort – kommunen, regionen, riksdagen, regeringen, EU eller domstolen. Frågan skrivs och läses upp, fel kostar ingen stjärna.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <h1>Vem bestämmer?</h1>
+    <p class="starttext">En fråga i taget: vem fattar beslutet? Tryck på kommunen, regionen, riksdagen, regeringen, EU eller domstolen. Rätt svar på första försöket ger en stjärna – fel kostar inget, du försöker igen.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 7–9, samhällskunskap. En runda tar ungefär fem minuter.</p>
+    <details class="larare">
+      <summary>För dig som är vuxen</summary>
+      <p><strong>Lgr22, samhällskunskap åk 7–9:</strong> ”Sveriges politiska system med Europeiska unionen, riksdag, regering, Sametinget, regioner och kommuner. Sveriges grundlagar.” (SH.7-9.3.3) och ”Var olika beslut fattas och exempel på hur besluten påverkar individer, grupper och samhället i stort. Individers och gruppers möjligheter att påverka den demokratiska processen.” (SH.7-9.3.4)</p>
+      <p>Appen tränar var olika beslut fattas i tre nivåer: kommun och region (skolmat, bibliotek, kollektivtrafik, vård, gator), riksdag och regering (lagar, statsbudget, utrikespolitik, förordningar, statsminister) samt EU och domstol (GDPR, roaming, kemikalier, brottmål och prövning av myndighetsbeslut). Frågan står skriven och läses upp, så appen fungerar med ljudet avstängt. Ett fel kostar ingen stjärna; efter ett fel får du en ledtråd, efter två visas rätt svar med en förklaring.</p>
+      <p>Fakta är hämtad från Sveriges grundlagar och de vanligaste offentliga källorna om kommuner, regioner, riksdag, regering, EU och domstolsväsendet. Kunskapskraven är citerade ordagrant från Skolverket, Lgr22. Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn.</p>
+    </details>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <span id="nivaKnapp" class="chip">Nivå 1</span>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor i denna nivå">0</span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <div id="scen"></div>
+  <p id="fragText"></p>
+  <div id="kort"></div>
+  <p id="svarText" aria-live="polite"></p>
+  <div id="nastarad"><button id="nasta" type="button" hidden>Nästa</button></div>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <p id="rutaText"></p>
+    <p id="rutaSiffra"></p>
+    <button id="rutaKnapp" type="button">Nivå 2</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
