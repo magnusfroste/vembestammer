@@ -70,7 +70,8 @@
       s += '<path d="M400 220 q30 -40 62 -6 q26 26 58 -2" fill="none" stroke="#E4572E" stroke-width="9" stroke-linecap="round"/>';
       s += '<circle cx="430" cy="300" r="30" fill="#DDE8CE" stroke="' + T + '" stroke-width="4"/>';
       s += '<rect x="480" y="272" width="76" height="56" rx="10" fill="#F2B441" stroke="' + T + '" stroke-width="4"/>';
-      s += '<path d="M600 200 l34 84 M634 200 l-34 84" stroke="' + T + '" stroke-width="7" stroke-linecap="round"/>';
+      s += '<path d="M650 170 l0 46 M666 170 l0 46 M682 170 l0 46 M650 216 q16 18 32 0 M666 226 l0 120" fill="none" stroke="' + T + '" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>';
+      s += '<path d="M716 346 L716 170 Q746 200 738 270 L726 270" fill="#E8E2D6" stroke="' + T + '" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>';
       s += person(200, 400, ACC); s += person(760, 400, '#7C9A6B');
       return s;
     },
@@ -209,8 +210,13 @@
       });
       s += '<rect x="300" y="400" width="360" height="30" fill="#EFE7D6" stroke="' + T + '" stroke-width="5"/>';
       s += '<text x="480" y="490" text-anchor="middle" font-size="26" font-weight="700" fill="' + T + '">DOMSTOL</text>';
-      s += '<path d="M690 250 l70 0 M725 250 l0 90" stroke="' + T + '" stroke-width="8" stroke-linecap="round"/>';
-      s += '<rect x="700" y="330" width="50" height="26" rx="6" fill="#8A6A4A" stroke="' + T + '" stroke-width="4"/>';
+      s += '<rect x="690" y="372" width="96" height="28" rx="8" fill="#8A6A4A" stroke="' + T + '" stroke-width="4"/>';
+      s += '<g transform="rotate(-35 740 300)">';
+      s += '<rect x="732" y="290" width="16" height="110" rx="6" fill="#B08354" stroke="' + T + '" stroke-width="4"/>';
+      s += '<rect x="700" y="250" width="80" height="44" rx="10" fill="#8A6A4A" stroke="' + T + '" stroke-width="5"/>';
+      s += '<rect x="694" y="256" width="12" height="32" rx="4" fill="#6B4F35" stroke="' + T + '" stroke-width="4"/>';
+      s += '<rect x="774" y="256" width="12" height="32" rx="4" fill="#6B4F35" stroke="' + T + '" stroke-width="4"/>';
+      s += '</g>';
       return s;
     },
     forvaltning: function () {
@@ -231,8 +237,16 @@
       s += '<rect x="410" y="140" width="140" height="26" rx="8" fill="#FFFDF7" stroke="' + T + '" stroke-width="5"/>';
       s += '<circle cx="450" cy="390" r="14" fill="#FFFDF7" stroke="' + ACC + '" stroke-width="4"/>';
       s += '<circle cx="510" cy="410" r="10" fill="#FFFDF7" stroke="' + ACC + '" stroke-width="4"/>';
-      s += '<path d="M690 190 L770 190 L730 270 Z" fill="' + GUL + '" stroke="' + T + '" stroke-width="5" stroke-linejoin="round"/>';
-      s += '<text x="730" y="248" text-anchor="middle" font-size="34" font-weight="700" fill="' + T + '">!</text>';
+      s += '<path d="M690 270 L770 270 L730 190 Z" fill="' + GUL + '" stroke="' + T + '" stroke-width="5" stroke-linejoin="round"/>';
+      s += '<text x="730" y="260" text-anchor="middle" font-size="34" font-weight="700" fill="' + T + '">!</text>';
+      var B = '#B9824F';
+      s += '<circle cx="190" cy="262" r="20" fill="' + B + '" stroke="' + T + '" stroke-width="4"/><circle cx="270" cy="262" r="20" fill="' + B + '" stroke="' + T + '" stroke-width="4"/>';
+      s += '<ellipse cx="230" cy="380" rx="56" ry="62" fill="' + B + '" stroke="' + T + '" stroke-width="5"/>';
+      s += '<ellipse cx="230" cy="390" rx="30" ry="34" fill="#E6C49C"/>';
+      s += '<circle cx="230" cy="296" r="46" fill="' + B + '" stroke="' + T + '" stroke-width="5"/>';
+      s += '<ellipse cx="230" cy="312" rx="18" ry="13" fill="#E6C49C"/><circle cx="230" cy="306" r="6" fill="' + T + '"/>';
+      s += '<circle cx="214" cy="286" r="5" fill="' + T + '"/><circle cx="246" cy="286" r="5" fill="' + T + '"/>';
+      s += '<circle cx="186" cy="430" r="18" fill="' + B + '" stroke="' + T + '" stroke-width="4"/><circle cx="274" cy="430" r="18" fill="' + B + '" stroke="' + T + '" stroke-width="4"/>';
       s += '<text x="480" y="500" text-anchor="middle" font-size="26" font-weight="700" fill="' + T + '">KEMIKALIER I LEKSAKER</text>';
       return s;
     }
